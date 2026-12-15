@@ -34,8 +34,6 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$
           <br>
             $\color{#90302F}{\textsf{ she/they | 16yo }}$
           <br>
-            $\color{#90302F}{\textsf{ unlabeled}}$ 
-          <br>
             $\color{#90302F}{\textsf{ Tony Stark kin!!}}$ 
           <br>
             $\color{#90302F}{\textsf{ · · ─ · · ─ · ·}}$ 
