@@ -1,23 +1,9 @@
-<p align="center">
-  <img width="1668" height="151" src="https://i.imgur.com/qc6Asxb.png">
-</p>
-
-<br>
 
 
-<img align="right" src="https://ajajajuh.carrd.co/assets/images/image29.png?v=765eb991" width=600>
+<img align="left" src="https://ajajajuh.carrd.co/assets/images/image39.png?v=2bda290b" width=400>
 
-<p align="center">$\color{#506C74}{\textsf{ ꉂ(˵˃ ᗜ ˂˵) }}$ 
 
-<p align="center">
-$\color{#7A8F94}{\textsf{ Ponytown's}}$ 
-  <br>
-    <sup><a href="https://github.com/piddlesjet">Bucky Barnes and Tony Stark</a></sup>
-  <br>
-    <sup><a href="https://github.com/marvelous-pt">Bucky Barnes</a></sup>
-  <br>
-    <sup><a href="https://github.com/juminotown">Tony Stark</a></sup>
-  
+<p align="center">$\color{#AD1A0B}{\textsf{ (๑ᵔ⤙ᵔ๑)) }}$ 
 
 
 <div style="text-align: center;" align="center">
@@ -28,17 +14,17 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$
         <div align="center">
           <br>
           <br>
-            $\color{#90302F}{\textsf{ ⎊જ⁀➴⍟ }}$ 
+            $\color{#F3CC61}{\textsf{ ۞ ♡ ⎊ }}$ 
           <br>
-            $\color{#90302F}{\textsf{ May/Tony }}$ 
+            $\color{#C87E39}{\textsf{ GRIZZYCOMP }}$ 
           <br>
-            $\color{#90302F}{\textsf{ she/they | 16yo }}$
+            <sup>
+              <a href="https://weepingsaturn.straw.page"> strawpage </a> 
+            </sup>
           <br>
-             $\color{#90302F}{\textsf{ always w2i, c+h }}$
+             $\color{#BC4E14}{\textsf{ OSDD-1B SYS }}$
           <br>
-            $\color{#90302F}{\textsf{ Tony Stark kin!!}}$ 
-          <br>
-            $\color{#90302F}{\textsf{ · · ─ · · ─ · ·}}$ 
+            $\color{#AD1A0B}{\textsf{ ▄︻デ══━一💥 }}$ 
           <br>
           <br>
           <br>
@@ -47,63 +33,51 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$
     <tr>
       <td>
         <div align="center">
-           <img src="https://komarev.com/ghpvc/?username=webbedinrot&color=97A7AC&style=flat&label=Arc_reactors&abbreviated=true" /> 
+           <img src="https://komarev.com/ghpvc/?username=IR0NSTR4NG3&color=C87E39&style=flat&label=☕︎&abbreviated=true" /> 
       </td>
     </tr>
   </table>
 
-<br>
-
-
-
-<br>
-
-<img src="https://ajajajuh.carrd.co/assets/images/image31.png?v=bfac8cac" width=300>
-
-<img align="left" src="https://ajajajuh.carrd.co/assets/images/image30.png?v=bfac8cac" width=400>
-
-<br>
-  <br>
+   <br>
     <br>
-    
-<p align="center">$\color{#7A8F94}{\textsf{ Links!}}$
+     <br>
+      <br>
+       <br>
 
-  <br>
-  
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Special+Elite&weight=300&size=18&letterSpacing=&pause=1000&color=C87E39&center=true&vCenter=true&multiline=true&width=600&height=60&lines=+%E2%80%9CWhat+is+your+job+exactly+besides+making+balloon+animals%3F%E2%80%9D;%E2%80%9CProtecting+your+reality...+douche+bag.%E2%80%9D" alt="Typing SVG" /></a>
 
-<p align="center">$\color{#506C74}{\textsf{ ✦•┈๑⋅⋯ ⋯⋅๑┈•✦ }}$ 
-  <br>
+
+   <br>
     <br>
+     <br>
+      <br>
+       <br>
+<img align="right" src="https://ajajajuh.carrd.co/assets/images/image37.png?v=2bda290b" width=200>
+<p align="center">$\color{#AD1A0B}{\textsf{ hi love ya Kiddo}}$ 
+<img align="right" src="https://ajajajuh.carrd.co/assets/images/image38.png?v=2bda290b" width=200>
 
 
-<sup>
-  <a href="https://moonrotten.straw.page">strawpage</a>
-    $\color{#7A8F94}{\textsf{ ┆ }}$
-  <a href="https://en.pronouns.page/@moonrotten">pronouns.page</a>
-    $\color{#7A8F94}{\textsf{ ┆ }}$
-  <a href="https://guns.lol/mankiras">guns.lol</a> 
-    <br>
-  <a href="https://mayormaynot01.atabook.org">  atabook</a> 
-    $\color{#7A8F94}{\textsf{ ┆ }}$
-  <a href="https://www.tumblr.com/majusrajzos">tumblr(art)</a>
-</sup>
 
-<p align="center">$\color{#506C74}{\textsf{ ・・・・・ }}$ 
+
+
+<img align="left" src="https://ajajajuh.carrd.co/assets/images/image40.png?v=2bda290b" width=400>
+
+ 
+
+<p align="center">$\color{#AD1A0B}{\textsf{ made by ⦮ ⦯꠹}}$ 
+  <br>
+    <sup><a href="https://github.com/webbedinrot"> webbedinrot </a></sup>
 
 <br>
  <br>
   <br>
-   <br>
 
- <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=3qdgmtgces9wrpq2r6qcytgj9&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3qdgmtgces9wrpq2r6qcytgj9&cover_image=true&theme=natemoo-re&show_offline=true&background_color=322f2f&interchange=false&profanity=false&hide_remaster=false&bar_color=a06e78&bar_color_cover=false" width=300>
+<p align="right">
+<a align="right" href="https://github.com/kittinan/spotify-github-profile">
+    <img align="right" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31m7y6sazvahtog4pbfvwf4onwye&cover_image=false&theme=default&show_offline=false&background_color=6b0005&interchange=true&profanity=false&hide_remaster=false&bar_color=e06c00">
   </a>
-
-<br>
- <br>
-  <br>
-   <br>
+</p>
 
 <p align="center">
-  <img width="1668" height="151" src="https://i.imgur.com/ZeN6zJf.png" />
+  <img width="1400" src="https://i.imgur.com/ruI71pv.png" />
 </p>
